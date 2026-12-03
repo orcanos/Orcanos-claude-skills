@@ -1,3 +1,9 @@
+---
+name: orcanos-workflow-chart
+description: Read an Orcanos item type's workflow (process flow) — its states, allowed transitions and the e-signature processes that gate them — from the workflowchart page, since no Orcanos API returns it. Use when asked for an item type's lifecycle, states, transitions, signature gates, process flow, or to check or write an SOP against the configured Orcanos workflow (e.g. CAPA, NCR, complaints).
+revision: 1.0.0
+---
+
 # Orcanos Workflow / Process Flow — reading an item type's lifecycle
 
 How to get an Orcanos item type's **states, transitions, and the e-signature processes that gate

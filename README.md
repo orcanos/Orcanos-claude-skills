@@ -2,6 +2,29 @@
 
 Reusable Claude Code skills for Orcanos projects. Each skill is a folder with a `SKILL.md` file that Claude Code auto-invokes based on task context.
 
+## Install as a plugin (recommended)
+
+This repository is a Claude Code plugin marketplace. It has one plugin, `orcanos-skills`, which
+contains every skill in `skills/`. In Claude Code (CLI), run:
+
+```
+/plugin marketplace add orcanos/Orcanos-claude-skills
+/plugin install orcanos-skills@orcanos-claude-skills
+```
+
+or from a shell:
+
+```
+claude plugin marketplace add orcanos/Orcanos-claude-skills
+claude plugin install orcanos-skills@orcanos-claude-skills
+```
+
+The repository is private, so your Git must already be able to clone it (GitHub sign-in or token).
+Get updates with `/plugin marketplace update orcanos-claude-skills`. Skills appear as
+`orcanos-skills:<skill-name>`.
+
+Use either the plugin or `install.bat` / `install.sh`, not both, or every skill is loaded twice.
+
 ## Skills
 
 | Skill | Description |

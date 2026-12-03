@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "orcanos-claude-skills",
+  "description": "Claude Code skills for Orcanos projects: Orcanos API and external app auth, requirements and compliance, testing, deployment, and UI kit styling.",
+  "owner": {
+    "name": "Orcanos"
+  },
+  "plugins": [
+    {
+      "name": "orcanos-skills",
+ skills in one plugin. Every folder skills/<name>/SKILL.md is a skill.",      "source": "./",
+      "description": "All Orcanos
+      "version": "1.0.0",
+      "author": {
+        "name": "Orcanos"
+      },
+      "homepage": "https://github.com/orcanos/Orcanos-claude-skills",
+      "repository": "https://github.com/orcanos/Orcanos-claude-skills",
+      "category": "development",
+      "keywords": ["orcanos", "alm", "requirements", "compliance", "iec-62304"]
+    }
+  ]
+}

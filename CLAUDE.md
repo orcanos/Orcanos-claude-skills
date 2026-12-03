@@ -66,6 +66,18 @@ The `description` field is the trigger — Claude reads it to decide when to aut
 4. Run `/reload-plugins` in Claude Code to pick it up
 5. Commit and push
 
+## Plugin marketplace
+
+The repo is a plugin marketplace: `.claude-plugin/marketplace.json` lists one plugin, `orcanos-skills`,
+whose source is the repo root (`.claude-plugin/plugin.json`). Every `skills/<name>/SKILL.md` is
+picked up automatically, so a new skill needs no manifest change. `skills/synced/` and `skills/.trash/`
+are not loaded, because their SKILL.md files are nested deeper.
+
+- Every SKILL.md must start with YAML frontmatter (`name`, `description`), or it is not a valid skill.
+- Bump `version` in both `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` on each
+  release. Users get changes only when the version changes.
+- Check with `claude plugin validate .` before pushing.
+
 ---
 
 ## Installing Skills (for end users)

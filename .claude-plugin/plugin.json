@@ -1,0 +1,11 @@
+{
+  "name": "orcanos-skills",
+  "description": "All Orcanos skills in one plugin. Every folder skills/<name>/SKILL.md is a skill.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Orcanos"
+  },
+  "homepage": "https://github.com/orcanos/Orcanos-claude-skills",
+  "repository": "https://github.com/orcanos/Orcanos-claude-skills",
+  "keywords": ["orcanos", "alm", "requirements", "compliance", "iec-62304"]
+}
