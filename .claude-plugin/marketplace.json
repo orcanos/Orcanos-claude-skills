@@ -8,8 +8,8 @@
   "plugins": [
     {
       "name": "orcanos-skills",
- skills in one plugin. Every folder skills/<name>/SKILL.md is a skill.",      "source": "./",
-      "description": "All Orcanos
+      "source": "./",
+      "description": "All Orcanos skills in one plugin. Every folder skills/<name>/SKILL.md is a skill.",
       "version": "1.0.0",
       "author": {
         "name": "Orcanos"
